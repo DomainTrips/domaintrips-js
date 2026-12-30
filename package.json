@@ -1,0 +1,30 @@
+{
+  "name": "domaintrips",
+  "version": "0.1.0",
+  "description": "Official JavaScript and TypeScript client for the DomainTrips API: WHOIS, DNS, SSL, email, security and SEO checks for any domain.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "keywords": ["domaintrips", "whois", "dns", "ssl", "security-headers", "seo", "domain", "api", "sdk"],
+  "homepage": "https://domaintrips.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DomainTrips/domaintrips-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DomainTrips/domaintrips-js/issues"
+  },
+  "author": "DomainTrips <support@domaintrips.com>",
+  "license": "MIT"
+}
